@@ -4,15 +4,21 @@ __pycache__/
 *$py.class
 *.sqlite
 celerybeat-schedule
+.venv/
+venv/
+env/
 
 # Node / Vite
 node_modules/
 dist/
 .vite/
 
-# Local env files
+# Local env files (NUNCA commitar segredos)
+.env
 .env.local
 .env.*.local
+**/.env
+frontend/.env
 
 # OS files
 .DS_Store

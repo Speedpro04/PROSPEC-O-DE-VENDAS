@@ -22,7 +22,7 @@ class OutscraperService:
         headers = {"X-API-KEY": self.api_key}
         
         try:
-            response = requests.get(self.base_url, params=params, headers=headers)
+            response = requests.get(self.base_url, params=params, headers=headers, timeout=60)
             data = response.json()
             
             if "data" in data:

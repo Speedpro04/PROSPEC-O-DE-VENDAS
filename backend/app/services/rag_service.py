@@ -82,6 +82,17 @@ class RAGService:
         scored.sort(key=lambda x: x[0], reverse=True)
         return [c for _, c in scored[:limit]]
 
+    def buscar_contexto(self, question: str, product: str | None, limit: int = 4) -> str:
+        """
+        Recuperação pura (sem chamar LLM) para o vendedor automático.
+        Devolve apenas o texto dos melhores trechos da base — munição barata
+        para injetar no prompt de geração da mensagem.
+        """
+        top_chunks = self._search(question=question, product=product, limit=limit)
+        if not top_chunks:
+            return ""
+        return "\n\n".join(c.text for c in top_chunks)
+
     async def ask(self, question: str, product: str | None, audience: str) -> dict:
         top_chunks = self._search(question=question, product=product)
 

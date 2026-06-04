@@ -9,3 +9,5 @@ celery
 redis
 python-multipart
 python-dotenv
+tzdata
+email-validator

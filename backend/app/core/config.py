@@ -23,7 +23,23 @@ class Settings(BaseSettings):
     INTERVALO_HORAS: int = 24
     MAX_TENTATIVAS: int = 3
 
+    # --- Super Vendedor ---
+    # WhatsApp do operador humano para receber handoffs (formato 55DDDNUMERO)
+    ADMIN_WHATSAPP: str = ""
+    # Token para autenticar o webhook da Evolution (header: x-webhook-token)
+    WEBHOOK_TOKEN: str = ""
+    # Limite de caracteres por mensagem (WhatsApp ignora texto longo)
+    MENSAGEM_MAX_CHARS: int = 350
+    # Anti-ban: intervalo aleatório (segundos) antes de enviar
+    ANTIBAN_DELAY_MIN: int = 3
+    ANTIBAN_DELAY_MAX: int = 9
+    # Temperatura (0-100) a partir da qual o lead vira handoff para humano
+    TEMPERATURA_HANDOFF: int = 75
+
     class Config:
         env_file = "../.env"
+        # Ignora variáveis extras no .env (ex.: AUTHENTICATION_API_KEY da Evolution)
+        # para não quebrar o boot com erro de "extra_forbidden".
+        extra = "ignore"
 
 settings = Settings()

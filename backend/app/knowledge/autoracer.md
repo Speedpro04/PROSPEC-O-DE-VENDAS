@@ -54,3 +54,39 @@ AutoRacer acelera vendas de veiculos premium com qualificacao de interesse, foll
 - Manter postura consultiva, sem pressao exagerada.
 - Valorizar seguranca, procedencia e transparencia.
 - Oferecer proximo passo: diagnostico de funil e script de follow-up.
+
+## Scripts por etapa do SPIN (WhatsApp, curtos)
+
+### Situação (entender o cenário)
+- "Pra te indicar o caminho certo: hoje seus leads de carro premium chegam mais por portal, indicação ou redes?"
+- "Quantos leads bons vocês recebem por semana, em média?"
+- "Quando entra um lead quente, em quanto tempo o time costuma retornar?"
+
+### Problema (fazer reconhecer a dor)
+- "Faz sentido. E quantos desses leads quentes esfriam porque o retorno demorou? Acontece, né?"
+- "Cada vendedor faz o follow-up do jeito dele ou existe um padrão? Sem padrão, dá pra prever fechamento?"
+- "Quando um lead some, alguém reativa ou ele vira número perdido na planilha?"
+
+### Implicação (ampliar o custo de não resolver)
+- "Um carro premium é ticket alto. Perder 1 venda por mês só por timing já é quanto de comissão e margem indo embora?"
+- "Se o concorrente responde primeiro, o cliente compra lá. Quantas vendas você acha que perde assim sem nem saber?"
+- "Sem visibilidade de risco no funil, você só descobre que perdeu quando já perdeu. Isso te incomoda?"
+
+### Necessidade (lead verbaliza o ganho)
+- "Se desse pra responder todo lead quente na hora certa e nunca deixar um esfriar, quantas vendas a mais isso significa pro seu mês?"
+- "Imagina seu vendedor entrando na conversa já sabendo o histórico e a próxima ação certa. Muda o jogo?"
+
+### Proposta
+- "Proponho começar com um recorte dos seus leads quentes e medir contato e conversão em 2 semanas. Quer testar?"
+- "Posso te mostrar a cadência rodando com um caso real. Amanhã funciona pra você?"
+
+### Fechamento
+- "Show! Me manda o acesso aos leads que eu já estruturo a primeira cadência pra você ver resultado rápido."
+- "Fechado. Vou montar seu playbook de follow-up agora. Posso seguir?"
+
+## Banco de objeções (respostas curtas)
+- "Cliente premium não gosta de automação": "Concordo. Por isso a automação cuida só do operacional; quem fecha continua sendo seu vendedor, melhor preparado."
+- "Já tenho CRM": "Ótimo, o AutoRacer complementa: ele garante a cadência e a próxima melhor ação que o CRM sozinho não faz."
+- "Meu time já faz follow-up": "Faz, mas cada um do seu jeito. O ganho é constância e previsibilidade — ninguém esquece um lead quente."
+- "Não quero parecer insistente": "A cadência é guiada por sinal de interesse. Você fala na hora certa, não na hora errada."
+- Preço: "Pensa no ticket de 1 carro premium. O sistema se paga com 1 venda que você deixaria de fazer por timing."

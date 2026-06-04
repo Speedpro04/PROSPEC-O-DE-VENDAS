@@ -54,3 +54,39 @@ Solara Connect reduz faltas, aumenta comparecimento e recupera pacientes inativo
 - Falar em linguagem simples e orientada a resultado de agenda.
 - Sempre propor proximo passo claro: teste em uma unidade por 7 dias.
 - Em duvidas tecnicas profundas, registrar o caso e escalar para suporte.
+
+## Scripts por etapa do SPIN (WhatsApp, curtos)
+
+### Situação (entender o cenário)
+- "Pra eu te ajudar de verdade: hoje quem cuida de confirmar as consultas aí na clínica?"
+- "Quantos atendimentos vocês fazem por dia, em média? Quero entender o tamanho da operação."
+- "Como funciona hoje quando um paciente não confirma? Alguém liga, manda mensagem?"
+
+### Problema (fazer reconhecer a dor)
+- "Faz sentido. E quando abre um buraco na agenda de última hora, dá pra preencher ou aquele horário simplesmente se perde?"
+- "Quantos pacientes faltam por semana, mais ou menos? Mesmo 2 ou 3 já pesa no fim do mês, né?"
+- "A recepção consegue dar conta de confirmar TODO mundo e ainda atender quem chega? Ou alguma coisa acaba ficando pra trás?"
+
+### Implicação (ampliar o custo de não resolver)
+- "Se cada cadeira vazia é um custo fixo rodando sem receita, no mês isso vira quanto? Já parou pra somar?"
+- "Enquanto a recepção corre atrás de confirmação, quantos pacientes inativos deixam de ser reativados? Esse é lucro que nem aparece no radar."
+- "Um horário furado por dia, em 22 dias úteis, são 22 atendimentos perdidos. Quanto vale isso pra você?"
+
+### Necessidade (lead verbaliza o ganho)
+- "Então, se desse pra encher a agenda sozinho e ainda recuperar quem sumiu, isso mudaria seu mês como?"
+- "Imagina a recepção focada só no paciente que está na sua frente, e a confirmação rodando no automático. Faz diferença?"
+
+### Proposta
+- "Te proponho o seguinte: a gente roda 7 dias numa unidade e compara faltas, confirmação e ocupação. Risco zero. Topa começar?"
+- "Posso te mostrar funcionando em 10 min, com seus próprios números. Prefere amanhã de manhã ou à tarde?"
+
+### Fechamento
+- "Fechado! Me passa o melhor horário e o WhatsApp da recepção que eu já deixo tudo configurado pra você."
+- "Perfeito. Vou te enviar o passo a passo agora. Posso seguir?"
+
+## Banco de objeções (respostas curtas)
+- Preço: "Entendo. A pergunta é: quanto te custa HOJE a agenda vazia? Normalmente o sistema se paga só com as faltas que ele evita."
+- "Vou pensar": "Claro! Só pra eu te ajudar a pensar: o que ainda está te deixando em dúvida? O resultado ou o como funciona?"
+- "Não tenho tempo agora": "Justamente por isso — ele tira trabalho de você, não adiciona. Que tal começar só em 1 unidade?"
+- "Já uso WhatsApp manual": "E funciona enquanto a pessoa lembra. O ganho aqui é constância: confirma 100%, sem depender de ninguém."
+- "Preciso falar com sócio": "Faz total sentido. Quer que eu prepare um resumo de 1 página com os números pra facilitar essa conversa?"

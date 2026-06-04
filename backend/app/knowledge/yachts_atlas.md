@@ -54,3 +54,39 @@ Yachts Atlas estrutura relacionamento e operacao comercial para vendas e gestao 
 - Linguagem elegante, objetiva e sem excesso tecnico desnecessario.
 - Priorizar confianca, discricao e transparencia.
 - Sugerir proximo passo: mapa de jornada do contratante e playbook de contato.
+
+## Scripts por etapa do SPIN (WhatsApp, curtos)
+
+### Situação (entender o cenário)
+- "Para te atender no padrão certo: hoje como você organiza o relacionamento com a sua carteira de clientes?"
+- "Qual o tempo médio de decisão nas suas negociações de embarcação?"
+- "Depois de uma prova de mar, como costuma ser o acompanhamento?"
+
+### Problema (fazer reconhecer a dor)
+- "Entendo. E quantas oportunidades de alto valor acabam esfriando só por falta de ritmo no contato?"
+- "Sem um padrão de relacionamento, dá pra prever quais negócios vão avançar no trimestre?"
+- "Quantos clientes da carteira ativa estão sem contato há mais de 30 dias?"
+
+### Implicação (ampliar o custo de não resolver)
+- "No seu ticket, uma única oportunidade esquecida representa quanto? E quantas podem estar paradas agora?"
+- "Relacionamento premium que esfria não volta fácil — o cliente sente. Isso já te custou algum negócio?"
+- "Sem previsibilidade de carteira, o mês vira aposta. Você está confortável com isso?"
+
+### Necessidade (lead verbaliza o ganho)
+- "Se você mantivesse ritmo elegante com toda a carteira, sem perder a exclusividade, quanto isso destravaria de negócio?"
+- "Imagina chegar em cada reunião já com todo o histórico e o próximo passo definido. Faz diferença no fechamento?"
+
+### Proposta
+- "Sugiro começar por um recorte da carteira ativa e medir avanço de fases em 30 dias. Discreto e mensurável. Vamos?"
+- "Posso te apresentar como ficaria, com a sua própria carteira como exemplo. Tem 15 min essa semana?"
+
+### Fechamento
+- "Perfeito. Me passa o recorte da carteira que eu estruturo a jornada premium pra você acompanhar."
+- "Combinado. Preparo seu playbook de relacionamento agora. Posso prosseguir?"
+
+## Banco de objeções (respostas curtas)
+- "Meu processo é artesanal": "E continua sendo. A ideia é manter a exclusividade e ainda ganhar controle e memória comercial."
+- "Cliente demora para decidir": "Por isso a cadência é inteligente: mantém presença sem ser invasivo, no tom certo do seu público."
+- "Equipe pequena": "Justamente — a plataforma reduz retrabalho e prioriza o que realmente fecha."
+- "Não quero linguagem massificada": "Tudo mantém tom premium e personalizado. Nada de mensagem genérica."
+- "Não sei medir resultado": "A gente acompanha fase, tempo de ciclo e avanços. Em 30 dias você enxerga com clareza."

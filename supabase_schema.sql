@@ -18,6 +18,14 @@ CREATE TABLE IF NOT EXISTS public.leads (
   tentativas INT DEFAULT 0,
   ultima_resposta TIMESTAMPTZ,
   dores_identificadas TEXT[],
+  -- Super Vendedor:
+  temperatura INT DEFAULT 0,
+  opt_out BOOLEAN DEFAULT false,
+  precisa_humano BOOLEAN DEFAULT false,
+  objecao_atual TEXT,
+  resumo_ia TEXT,
+  ultima_msg_lead TIMESTAMPTZ,
+  ultima_msg_nossa TIMESTAMPTZ,
   created_at TIMESTAMPTZ DEFAULT now(),
   updated_at TIMESTAMPTZ DEFAULT now()
 );
@@ -30,6 +38,22 @@ CREATE TABLE IF NOT EXISTS public.mensagens (
   conteudo TEXT NOT NULL,
   canal TEXT DEFAULT 'whatsapp',
   estagio_spin TEXT,
+  whatsapp_msg_id TEXT,
+  temperatura INT,
+  tipo TEXT DEFAULT 'texto',
+  created_at TIMESTAMPTZ DEFAULT now()
+);
+CREATE UNIQUE INDEX IF NOT EXISTS idx_mensagens_wamid
+  ON public.mensagens(whatsapp_msg_id) WHERE whatsapp_msg_id IS NOT NULL;
+
+-- TABELA: notificacoes (handoff / alertas para o operador)
+CREATE TABLE IF NOT EXISTS public.notificacoes (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  lead_id UUID REFERENCES public.leads(id) ON DELETE CASCADE,
+  tipo TEXT NOT NULL,
+  titulo TEXT NOT NULL,
+  detalhe TEXT,
+  lida BOOLEAN DEFAULT false,
   created_at TIMESTAMPTZ DEFAULT now()
 );
 
@@ -83,9 +107,16 @@ ALTER TABLE public.leads ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.mensagens ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.campanhas ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.scheduler_jobs ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.notificacoes ENABLE ROW LEVEL SECURITY;
 
 -- Policies (acesso aberto para o service_role, anon pode ler/escrever)
+DROP POLICY IF EXISTS "leads_all" ON public.leads;
 CREATE POLICY "leads_all" ON public.leads FOR ALL USING (true) WITH CHECK (true);
+DROP POLICY IF EXISTS "mensagens_all" ON public.mensagens;
 CREATE POLICY "mensagens_all" ON public.mensagens FOR ALL USING (true) WITH CHECK (true);
+DROP POLICY IF EXISTS "campanhas_all" ON public.campanhas;
 CREATE POLICY "campanhas_all" ON public.campanhas FOR ALL USING (true) WITH CHECK (true);
+DROP POLICY IF EXISTS "scheduler_all" ON public.scheduler_jobs;
 CREATE POLICY "scheduler_all" ON public.scheduler_jobs FOR ALL USING (true) WITH CHECK (true);
+DROP POLICY IF EXISTS "notificacoes_all" ON public.notificacoes;
+CREATE POLICY "notificacoes_all" ON public.notificacoes FOR ALL USING (true) WITH CHECK (true);
